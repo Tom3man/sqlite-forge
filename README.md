@@ -21,7 +21,7 @@ For development:
 ```bash
 git clone https://github.com/Tom3man/sqlite-forge.git
 cd sqlite-forge
-poetry install --with dev --with docs
+uv sync --all-groups
 ```
 
 ## Quick Start
@@ -63,10 +63,10 @@ db.export_table("./data/example_table.csv", format="csv")
 ## Development
 
 ```bash
-poetry run pytest
-poetry run ruff check .
-poetry run mypy
-poetry build
+uv run pytest
+uv run ruff check .
+uv run mypy
+uv build
 ```
 
 ## Documentation
@@ -75,7 +75,7 @@ poetry build
 - Build locally:
 
 ```bash
-poetry run mkdocs serve
+uv run mkdocs serve
 ```
 
 ## Release
@@ -85,7 +85,7 @@ poetry run mkdocs serve
 3. Publish:
 
 ```bash
-poetry publish --build
+uv publish --build
 ```
 
 ## Changelog

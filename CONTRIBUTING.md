@@ -5,16 +5,16 @@ Thanks for your interest in improving SQLite Forge.
 ## Setup
 
 ```bash
-poetry install --with dev --with docs
+uv install --with dev --with docs
 ```
 
 ## Local Quality Checks
 
 ```bash
-poetry run ruff check .
-poetry run mypy
-poetry run pytest
-poetry run mkdocs build --strict
+uv run ruff check .
+uv run mypy
+uv run pytest
+uv run mkdocs build --strict
 ```
 
 ## Pull Request Checklist
