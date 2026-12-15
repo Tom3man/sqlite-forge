@@ -1,6 +1,6 @@
 [project]
 name = "sqlite-forge"
-version = "1.1.6"
+version = "1.2.0"
 description = "Common tool for forging and maintaining SQLite databases"
 authors = [
     { name = "Tom", email = "tomrfreeman3@gmail.com" }
