@@ -24,3 +24,12 @@ The format is based on Keep a Changelog, and this project follows Semantic Versi
 ### Added
 
 - Initial public release.
+
+## [1.1.0] - 2026-12-15
+
+### Changed
+
+- Swapped out poetry for uv
+- Added dependabot in github actions
+- Loosened the criteria for pandas
+- Raised the criteria for python version (>=3.11)
