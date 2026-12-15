@@ -1,6 +1,6 @@
 [project]
 name = "sqlite-forge"
-version = "1.1.5"
+version = "1.1.6"
 description = "Common tool for forging and maintaining SQLite databases"
 authors = [
     { name = "Tom", email = "tomrfreeman3@gmail.com" }
@@ -31,8 +31,11 @@ Issues = "https://github.com/Tom3man/sqlite-forge/issues"
 
 [dependency-groups]
 dev = [
-    "ipykernel",
-    "ruff",
+    "ipykernel>=6.28.0,<7.0.0",
+    "pytest>=7.4.0,<8.0.0",
+    "pytest-cov>=6.0.0,<7.0.0",
+    "ruff>=0.9.7,<0.10.0",
+    "mypy>=1.15.0,<2.0.0",
 ]
 
 docs = [
